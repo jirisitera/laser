@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": [
+      {
+        "text": "Laser Game Resource Pack",
+        "color": "#ff0000"
+      }
+    ],
+    "pack_format": 84,
+    "min_format": 84,
+    "max_format": 84
+  }
+}
